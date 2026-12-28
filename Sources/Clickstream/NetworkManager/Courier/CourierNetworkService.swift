@@ -47,8 +47,8 @@ final class CourierNetworkService<C: CourierConnectable>: NetworkService {
 
     /// Initiate secondary network connection given `Connectable`
     /// - Parameters:
-    ///   - connectionStatusListener: A callback connection listerner
-    ///   - keepTrying: A flag to rery connect attempts
+    ///   - connectionStatusListener: A callback connection listener
+    ///   - keepTrying: A flag to retry connect attempts
     ///   - identifiers: Client's user identifiers
     func initiateCourierConnection(connectionStatusListener: ConnectionStatus?,
                                    identifiers: ClickstreamClientIdentifiers,

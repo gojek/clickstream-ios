@@ -20,7 +20,7 @@ protocol EventWarehouser {
     func stop()
 }
 
-/// A class resposible to split the event based on the type. 
+/// A class responsible to split the event based on the type. 
 final class DefaultEventWarehouser: EventWarehouser {
 
     typealias EventType = Event

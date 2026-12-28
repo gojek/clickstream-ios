@@ -14,7 +14,7 @@ public protocol TrackerDelegate: AnyObject {
     func getHealthEvent(event: HealthTrackerDTO)
 }
 
-/// Conform to this data source to send the current user location details to Clcikstream SDK
+/// Conform to this data source to send the current user location details to Clickstream SDK
 public protocol TrackerDataSource {
     
     /// Returns the current user location as `CSLocation` instance.

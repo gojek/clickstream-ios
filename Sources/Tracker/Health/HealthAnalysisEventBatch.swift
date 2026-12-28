@@ -29,7 +29,7 @@ struct HealthAnalysisEventBatch: Codable, Equatable {
     /// Client app session ID
     private(set) var sessionID: String?
     
-    /// Error reason like socket failure or JSON parsion error
+    /// Error reason like socket failure or JSON parsing error
     private(set) var reason: String?
     
     init(eventName: HealthEvents,

@@ -25,10 +25,10 @@ public struct ClickstreamCourierConstraints: ClickstreamConstraintsContract, Dec
     /// Wait time for the connection termination
     private(set) var connectionTerminationTimerWaitTime: TimeInterval
 
-    // Max retry interval for timimg out a batch
+    // Max retry interval for timing out a batch
     private(set) var maxRequestAckTimeout: TimeInterval
 
-    /// Max retires allowed batch
+    /// Max retries allowed per batch
     private(set) var maxRetriesPerBatch: Int
     
     // Max retry cache size on disk and memory
@@ -43,7 +43,7 @@ public struct ClickstreamCourierConstraints: ClickstreamConstraintsContract, Dec
     /// This is flag which determines whether the contained events be flushed when the app is launched for the first time by the user
     var flushOnAppLaunch: Bool
 
-    /// This is flag which determines whether the contained events be sent when the device's battery is more that it
+    /// This is flag which determines whether the contained events be sent when the device's battery is more than it
     var minBatteryLevelPercent: Float
     
     /// This is to configure time to live for events

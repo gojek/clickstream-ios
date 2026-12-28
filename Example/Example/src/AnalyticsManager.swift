@@ -72,7 +72,7 @@ class AnalyticsManager {
     /// - Parameter message: Proto that needs to be tracked
     func trackEvent(guid: String, message: Message) {
         guard let clickstream = clickstream else {
-            assertionFailure("Need to initialise clicksteam first before trying to send events!")
+            assertionFailure("Need to initialise clickstream first before trying to send events!")
             return
         }
         

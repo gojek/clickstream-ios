@@ -20,11 +20,11 @@ public protocol ClickstreamDelegate: AnyObject {
 /// Primary class for integrating Clickstream.
 public final class Clickstream {
     
-    /// States the various states of Clicstream connection
+    /// States the various states of Clickstream connection
     public enum ConnectionState {
         // When the socket is trying to connect
         case connecting
-        // When the socket is about to be closed. can be called when the app moves to backgroud
+        // When the socket is about to be closed. can be called when the app moves to background
         case closing
         // When the socket connection is closed
         case closed

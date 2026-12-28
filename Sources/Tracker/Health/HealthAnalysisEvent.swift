@@ -9,7 +9,7 @@
 import Foundation
 import GRDB
 
-/// Health event to track Drop Rate,  socket  & JSON parsion errors
+/// Health event to track Drop Rate,  socket  & JSON parsing errors
 struct HealthAnalysisEvent: Codable, Equatable, AnalysisEvent {
     
     /// Unique GUID of health event
@@ -18,13 +18,13 @@ struct HealthAnalysisEvent: Codable, Equatable, AnalysisEvent {
     /// Health event name
     private(set) var eventName: HealthEvents
     
-    /// Defines how event will be flushed i.e. Instantly/Aggredated
+    /// Defines how event will be flushed i.e. Instantly/Aggregated
     private(set) var eventType: TrackerConstant.EventType
     
     /// Timestamp for health event
     private(set) var timestamp: String
     
-    /// Error reason like socket failure or JSON parsion error
+    /// Error reason like socket failure or JSON parsing error
     private(set) var reason: String?
     
     /// GUID of client app event

@@ -15,7 +15,7 @@ public struct HealthTrackerDTO {
     /// Health event name
     public internal(set) var eventName: String!
     
-    /// Error reason like socket failure or JSON parsion error
+    /// Error reason like socket failure or JSON parsing error
     public internal(set) var failureReason: String?
     
     /// Time taken to connect to socket
