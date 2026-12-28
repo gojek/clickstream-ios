@@ -1,7 +1,7 @@
 
 # Clickstream Health Tracking!
 
-This is an additional feature of Clickstream SDK, which let us monitor the SDK's health i.e.
+This is an additional feature of Clickstream SDK, which lets us monitor the SDK's health i.e.
 
  1. **Drop rate of events:-** Number of events send by client app vs number of events successfully sent by SDK to backend. For example if 1000 events send by client app and 999 events are sent by Clickstream SDK to backend, then the drop rate is 0.1%.
  2. **Socket & connection error:-** We also track various other errors happening in the SDK like socket not connected, unable to send events due to low battery or network unavailable or Parsing exceptions thrown by backend.
@@ -16,7 +16,7 @@ To integrate Clickstream health tracker into your project specify the following 
 ## Usage
 
 ### Initialization
-Once intialized the tracker will start moniotiring the socket connections and funnel events in Clickstream, no explicit action or trigger needs to be done from client side.
+Once initialized the tracker will start monitoring the socket connections and funnel events in Clickstream, no explicit action or trigger needs to be done from client side.
 
     let customerInfo = CSCustomerInfo(signedUpCountry: "India", email: "test@test.com", currentCountry: "91", identity: 105)
     let sessionInfo = CSSessionInfo(sessionId: "1001")
@@ -28,7 +28,7 @@ Once intialized the tracker will start moniotiring the socket connections and fu
 
 ### ClickstreamHealthConfigurations
 
-Holds the configurations for health tracking, these onfigurations helps in having more control on the behaviour of Tracker.
+Holds the configurations for health tracking, these configurations help in having more control on the behaviour of Tracker.
 |Variable|Description|Type|Default Value|
 |--|--|-- |--|
 | minimumTrackedVersion |Track CS SDK health from minimum app version |String|-|
@@ -60,7 +60,7 @@ Container for all the common properties like customer, session and app to be add
 | **ClickStream Write to Socket Failed** | Tracks the instances when the clickstream event batch fails to get written on the socket. |Instant|critical| `event_name`, `failure_reason`, `event_batch_guid`|`event_name`, `failure_reason`|
 | **ClickStream Batch Sent**| Tracks the instances when the clickstream batch gets successfully sent to raccoon. |Aggregated|critical| `event_name`, `event_guid`|`event_name`, `event_guid`|
 |**Clickstream Event Batch Success Ack** | Tracks the instances when raccoon acks the event request|Aggregated|low| `event_name`, `event_batch_guid`|`event_name`, `event_batch_guid`|
-| **Clickstream Event Batch Error response** | Tracks the instances when the clickstream request results in a error response|Instant|critical| `event_name`, `event_batch_guid`|`event_name`, `event_batch_guid`|
+| **Clickstream Event Batch Error response** | Tracks the instances when the clickstream request results in an error response|Instant|critical| `event_name`, `event_batch_guid`|`event_name`, `event_batch_guid`|
 | **Clickstream Event Batch Timeout** | Tracks the instances when the clickstream event batch gets timed out|Instant|critical| `event_name`, `event_batch_guid`|`event_name`, `event_batch_guid`|
 | **ClickStream Flush On Background** | Tracks the instances when the clickstream batches are flushed on background|Aggregated|critical| `event_name`, `[event_guid]`|`event_name`, `[event_guid].count`|
 | **Clickstream Connection Success** | Tracks the connection attempt success instances|Instant|critical| `event_name`, `time_to_connection`|`event_name`, `time_to_connection`|

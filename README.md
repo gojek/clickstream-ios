@@ -90,12 +90,12 @@ Holds the configurations for clickstream. These constraints allow for fine-grain
 |  Maximum number of retries for connection| maxConnectionRetryInterval |	TimeInterval|30|
 | Maximum retry interval post a premature network disconnection (seconds) | maxRetryIntervalPostPrematureDisconnection |TimeInterval|30|
 | Maximum number of retries post a premature network disconnection | maxRetriesPostPrematureDisconnection |Int	|10|
-| Max Pint Interval (seconds) | maxPingInterval |TimeInterval	|15|
+| Max Ping Interval (seconds) | maxPingInterval |TimeInterval	|15|
 |This array holds all priority configs| priorities |[Priority]	|[Priority()]|
-|This is flag which determines whether the contained events be flushed when the app moves to background|	flushOnBackground|Boolean|false
+|This is flag which determines whether the contained events be flushed when the app moves to background|	flushOnBackground|Boolean|true
 |Wait time for the connection termination|connectionTerminationTimerWaitTime|	TimeInterval|8|
-|  Max retry interval for timimg out a batch| maxRequestAckTimeout |TimeInterval	|6|
-|  Max retires allowed batch|  maxRetriesPerBatch|Int	|20|
+|  Max retry interval for timing out a batch| maxRequestAckTimeout |TimeInterval	|6|
+|  Max retries allowed per batch|  maxRetriesPerBatch|Int	|20|
 |  Max retry cache size on disk and memory (bytes)|  maxRetryCacheSize|	Bytes|5000000|
 |  Connection retry duration|  connectionRetryDuration|	TimeInterval|3|
     

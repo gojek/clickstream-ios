@@ -11,7 +11,7 @@ import Foundation
 protocol HeartBeatable {
     
     /// Sends pingFrame with specified data.
-    /// - Parameter data: Data to be sent for pinfgFrame.
+    /// - Parameter data: Data to be sent for pingFrame.
     func sendPing(_ data: Data)
     
     /// Stop pings.

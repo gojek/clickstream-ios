@@ -35,13 +35,13 @@ final class DefaultDeviceStatus: DeviceStatus {
         }
     }
     
-    /// Callback get btattery status changes
+    /// Callback get battery status changes
     var onBatteryStatusChanged: BatteryStatus?
     
     /// Flag to check whether the device is running on low power or not
     var isDeviceLowOnPower: Bool = false {
         didSet {
-            // check if device battery status is changed from oldValue to newValue and if yes then tigger callback
+            // check if device battery status is changed from oldValue to newValue and if yes then trigger callback
             if oldValue != isDeviceLowOnPower {
                 // Perform callback on queue
                 performQueue.async { [weak self] in
@@ -95,7 +95,7 @@ final class DefaultDeviceStatus: DeviceStatus {
         self.addObservers()
     }
     
-    /// Disable battery monitoring anfd remove observers
+    /// Disable battery monitoring and remove observers
     func stopTracking() {
         self.isBatteryMonitoringEnabled = false
         self.removeObservers()

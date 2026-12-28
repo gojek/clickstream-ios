@@ -1,6 +1,6 @@
 import Foundation
 
-/// A class resposible to split the event based on the type.
+/// A class responsible to split the event based on the type.
 final class CourierEventWarehouser: EventWarehouser {
     
     typealias EventType = CourierEvent

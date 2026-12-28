@@ -19,10 +19,10 @@ protocol ClickstreamConstraintsContract {
     /// Wait time for the connection termination
     var connectionTerminationTimerWaitTime: TimeInterval { get }
     
-    // Max retry interval for timimg out a batch
+    // Max retry interval for timing out a batch
     var maxRequestAckTimeout: TimeInterval { get }
     
-    /// Max retires allowed batch
+    /// Max retries allowed per batch
     var maxRetriesPerBatch: Int { get }
     
     // Max retry cache size on disk and memory
@@ -37,7 +37,7 @@ protocol ClickstreamConstraintsContract {
     /// This is flag which determines whether the contained events be flushed when the app is launched for the first time by the user
     var flushOnAppLaunch: Bool { get }
     
-    /// This is flag which determines whether the contained events be sent when the device's battery is more that it
+    /// This is flag which determines whether the contained events be sent when the device's battery is more than it
     var minBatteryLevelPercent: Float { get }
 }
 
@@ -56,7 +56,7 @@ public struct ClickstreamConstraints: ClickstreamConstraintsContract {
     /// Maximum number of retries post a premature network disconnection.
     private(set) var maxRetriesPostPrematureDisconnection: Int
     
-    /// Max Pint Interval (seconds)
+    /// Max Ping Interval (seconds)
     private(set) var maxPingInterval: TimeInterval
     
     /// This array holds all priority configs.
@@ -68,10 +68,10 @@ public struct ClickstreamConstraints: ClickstreamConstraintsContract {
     /// Wait time for the connection termination
     private(set) var connectionTerminationTimerWaitTime: TimeInterval
     
-    // Max retry interval for timimg out a batch
+    // Max retry interval for timing out a batch
     private(set) var maxRequestAckTimeout: TimeInterval
     
-    /// Max retires allowed batch
+    /// Max retries allowed per batch
     private(set) var maxRetriesPerBatch: Int
     
     // Max retry cache size on disk and memory
@@ -86,7 +86,7 @@ public struct ClickstreamConstraints: ClickstreamConstraintsContract {
     /// This is flag which determines whether the contained events be flushed when the app is launched for the first time by the user
     var flushOnAppLaunch: Bool
     
-    /// This is flag which determines whether the contained events be sent when the device's battery is more that it
+    /// This is flag which determines whether the contained events be sent when the device's battery is more than it
     var minBatteryLevelPercent: Float
     
     /// Returns an instance of ClickstreamConstraints

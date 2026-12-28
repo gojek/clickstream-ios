@@ -45,7 +45,7 @@ final class DefaultClickstreamDependencies {
     /**
         Initializes an instance of the API with the given configurations.
         A NetworkBuildable instance. This instance acts as the only source of NetworkBuildable,
-        hence ensuring only one instane is tied to the Clickstream class.
+        hence ensuring only one instance is tied to the Clickstream class.
      */
     lazy var socketNetworkBuilder: any NetworkBuildable = {
          networkManagerDependencies.makeNetworkBuilder()
@@ -57,7 +57,7 @@ final class DefaultClickstreamDependencies {
 
     /** A EventWarehouser instance.
         This instance acts as the only source of EventWarehouser,
-        hence ensuring only one instane is tied to the Clickstream class.
+        hence ensuring only one instance is tied to the Clickstream class.
      */
     lazy var socketEventWarehouser: DefaultEventWarehouser = {
         EventSchedulerDependencies(
@@ -79,7 +79,7 @@ final class DefaultClickstreamDependencies {
 
     /**
         EventProcessor instance.
-        This instance acts as the only source of EventProcessor, hence ensuring only one instane is tied to the Clickstream class.
+        This instance acts as the only source of EventProcessor, hence ensuring only one instance is tied to the Clickstream class.
      */
     lazy var socketEventProcessor: DefaultEventProcessor = {
         EventProcessorDependencies(
